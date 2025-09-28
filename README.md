@@ -42,9 +42,9 @@ Este script automatiza completamente a configuração de um novo domínio no Ngi
 1. **Clone ou baixe o script:**
 
    ```bash
-   wget https://raw.githubusercontent.com/seu-usuario/nginx/main/add_domain_nginx.sh
+   wget https://raw.githubusercontent.com/leolmcoelho/nginx-proxy-setup/main/add_domain_nginx.sh
    # ou
-   curl -O https://raw.githubusercontent.com/seu-usuario/nginx/main/add_domain_nginx.sh
+   curl -O https://raw.githubusercontent.com/leolmcoelho/nginx-proxy-setup/main/add_domain_nginx.sh
    ```
 
 2. **Torne o script executável:**
@@ -167,9 +167,9 @@ This script completely automates the configuration of a new domain in Nginx, inc
 1. **Clone or download the script:**
 
    ```bash
-   wget https://raw.githubusercontent.com/your-username/nginx/main/add_domain_nginx.sh
+   wget https://raw.githubusercontent.com/leolmcoelho/nginx-proxy-setup/main/add_domain_nginx.sh
    # or
-   curl -O https://raw.githubusercontent.com/your-username/nginx/main/add_domain_nginx.sh
+   curl -O https://raw.githubusercontent.com/leolmcoelho/nginx-proxy-setup/main/add_domain_nginx.sh
    ```
 
 2. **Make the script executable:**
